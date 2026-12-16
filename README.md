@@ -14,7 +14,7 @@
 
 
 
-## 👋 Hi there! I'm Haryaksh Bhardwaj  
+## 👋 Hi there! I'm Haryaksh   
 
 💼 LinkedIn: https://www.linkedin.com/in/haryaksh-manuh-bhardwaj/
 
