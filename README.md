@@ -20,7 +20,7 @@
 
 📝 Medium blog: https://medium.com/@haryakshbhardwaj
 
-📫 Email: f20220900@goa.bits-pilani.ac.in
+📫 Email: f20220900@goa.bits-pilani.ac.in | haryakshbhardwaj@gmail.com
 
 
 
